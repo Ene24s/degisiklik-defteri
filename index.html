@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuş Yuvası · Değişiklik Defteri</title>
+<style>
+  :root{--orman:#2f4a3a;--pas:#b0593a;--hardal:#d9a25f;--kagit:#f8f4ec;--yuzey:#fffdf9;--murekkep:#1f2a22;--ikincil:#5f6b62;--cizgi:#e5ddcd;
+    --serif:"Iowan Old Style",Palatino,"Book Antiqua",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:var(--sans);color:var(--murekkep);background:var(--kagit);}
+  header{background:var(--orman);color:#fff;padding:30px 20px;text-align:center;}
+  header .logo{font-family:var(--serif);font-size:2rem;font-weight:600;}
+  header .logo span{color:var(--hardal);}
+  header p{margin:8px 0 0;opacity:.9;}
+  main{max-width:820px;margin:28px auto;padding:0 18px 60px;}
+  .aciklama{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:14px;padding:20px 24px;margin-bottom:24px;line-height:1.6;}
+  .aciklama h2{margin:0 0 10px;font-family:var(--serif);color:var(--orman);}
+  .aciklama code{background:#eef0e4;padding:2px 7px;border-radius:5px;font-size:.9em;}
+  .sayac{text-align:center;color:var(--ikincil);margin-bottom:18px;font-size:.95rem;}
+  .kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;}
+  .kart{background:var(--yuzey);border:1px solid var(--cizgi);border-radius:12px;padding:16px 18px;box-shadow:0 10px 24px -18px rgba(31,42,34,.4);}
+  .kart .ad{font-weight:700;color:var(--orman);}
+  .kart .no{font-size:.78rem;color:var(--ikincil);letter-spacing:.04em;}
+  .kart .mesaj{margin-top:8px;font-family:var(--serif);font-size:1.02rem;line-height:1.45;}
+  .kart .kus{float:right;font-size:1.3rem;}
+  footer{text-align:center;color:var(--ikincil);font-size:.85rem;padding:20px;}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Kuş<span>Yuvası</span> · Değişiklik Defteri</div>
+  <p>BT3051 Bilişim Güvenliği · 11.2 Sürüm Kontrolü ve Değişiklik Yönetimi</p>
+</header>
+<main>
+  <section class="aciklama">
+    <h2>Buraya bir satır ekle</h2>
+    <p>Bu sayfayı besleyen dosya <code>mesajlar.js</code>. Herkes o dosyaya <b>kendi satırını</b> ekleyip
+    GitHub'a <b>commit</b> atar. Commit'ten sonra bu sayfa yenilenince senin kuşun da burada belirir.
+    Sonra birlikte <code>git log</code> ve <code>git blame</code> ile kimin, ne zaman, neyi değiştirdiğine bakacağız.</p>
+    <p>Nasıl ekleyeceğin <b>README.md</b> dosyasında adım adım yazıyor.</p>
+  </section>
+  <div class="sayac" id="sayac"></div>
+  <div class="kartlar" id="kartlar"></div>
+</main>
+<footer>Bu sayfa <code>mesajlar.js</code> dosyasından üretilir. Değişiklikler GitHub geçmişinde kayıt altındadır.</footer>
+
+<script src="mesajlar.js"></script>
+<script>
+  function g(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+  const kuslar=['🐦','🐤','🕊️','🦜','🦉','🐧','🦆'];
+  const liste=(typeof mesajlar!=='undefined')?mesajlar:[];
+  document.getElementById('sayac').textContent=liste.length+' kişi deftere yazdı';
+  document.getElementById('kartlar').innerHTML=liste.map((m,i)=>
+    `<div class="kart"><span class="kus">${kuslar[i%kuslar.length]}</span>
+      <div class="ad">${g(m.ad||'')}</div><div class="no">${g(m.no||'')}</div>
+      <div class="mesaj">${g(m.mesaj||'')}</div></div>`).join('');
+</script>
+</body>
+</html>

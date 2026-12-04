@@ -1,0 +1,3 @@
+# Gizli bilgi içeren dosyalar depoya GİRMEMELİ
+.env
+*.local

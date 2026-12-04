@@ -1,0 +1,9 @@
+// Değişiklik Defteri — her öğrenci aşağıdaki listeye KENDİ satırını ekler.
+// Satır biçimi:  { no: "ÖĞRENCİ-NO", ad: "Ad Soyad", mesaj: "kısa bir not" },
+// Virgülü silme, satırı listenin içinde bırak.
+
+const mesajlar = [
+  { no: "100223041", ad: "Abdullah Dikyar", mesaj: "Defteri açtık, ilk kuş bizden." },
+  { no: "100223008", ad: "Sami Koçyiğit", mesaj: "Herkes bir satır eklesin, geçmişten kimin ne yazdığını göreceğiz." },
+  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---
+];
