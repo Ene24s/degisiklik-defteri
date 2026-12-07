@@ -5,6 +5,7 @@
 const mesajlar = [
   { no: "100223041", ad: "Abdullah Dikyar", mesaj: "Defteri açtık, ilk kuş bizden." },
   { no: "100223008", ad: "Sami Koçyiğit", mesaj: "Herkes bir satır eklesin, geçmişten kimin ne yazdığını göreceğiz." },
-  { no: "deneme", ad: "deneme ad soyad", mesaj: "Herkes bir satır eklesin,}
+  { no: "deneme", ad: "deneme ad soyad", mesaj: "Herkes bir satır eklesin,},
+    { no: "deneme", ad: "Ders", mesaj: "Herkes bir satır eklesin,}
   // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---
 ];
