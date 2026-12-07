@@ -38,11 +38,4 @@ sunumda `git log` ve `git blame` ile kimin ne zaman, neyi değiştirdiğini birl
 Bu 2 görüntü, hem "ben bir değişiklik yapıp sürüm kontrolüne işledim" (katılım) hem de
 "sürüm kontrolü kimin ne yaptığını kaydediyor" (konunun özü) kanıtını verir — yeterlidir.
 
-## Kurulum (siz, ders öncesi)
 
-1. Bu klasörü bir GitHub deposuna koyun (web'den "Add file → Upload files" ya da git ile push).
-2. Depo **Public** olsun, **Settings → Pages**'ten `main` dalını yayınlayın (site adresi oluşur).
-3. Öğrencileri **collaborator** eklemenize gerek yok; isterseniz herkes kendi hesabından
-   depoyu **fork** edip PR açar (daha ileri seviye), ya da sınırlı sayıda kişiyi collaborator ekleyip
-   doğrudan commit attırırsınız. Basit tutmak için: birkaç gönüllüyü collaborator ekleyip canlı yaptırın,
-   gerisini izlesin.
