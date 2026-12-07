@@ -10,5 +10,6 @@ const mesajlar = [
   Silmek için 2 Deneme
   Silmek için 3 Deneme
    
-  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---   
+  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---    
+  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---  çakışmalar düzeltildi 
 ];
