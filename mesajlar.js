@@ -17,3 +17,11 @@ const mesajlar = [
 
 
 
+  { no: "OGRENCİNUMARANIZ", ad: "ADSOYAD", mesaj: "Herkes bir satır eklesin,},
+  { no: "100223041", ad: "Abdullah Emin Dikyar", mesaj: "Herkes bir satır eklesin,},   
+   
+  // --- Yeni satırlarınızı buraya, bu çizginin altına ekleyin ---    
+
+  { no: "100223040", ad: "Enes ÖZCAN", mesaj: "Enes Özcanın satırı,},   
+
+];
